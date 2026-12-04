@@ -3,6 +3,7 @@
 const net = require("node:net");
 const utils = require("@iobroker/adapter-core");
 const { roleForJsType } = require("./lib/roles");
+const { registerUsedResource } = require("./lib/usedResources");
 
 const MAX_TIMER_MS = 2_147_483_647;
 
@@ -843,7 +844,9 @@ class Iec104Adapter extends utils.Adapter {
             this.log.error(`IEC-104 slave server error: ${error.message}`);
             void this.setStateAsync("info.connection", false, true);
         });
-        this.server.listen(cfg.port, cfg.bind);
+        this.server.listen(cfg.port, cfg.bind, () => {
+            registerUsedResource(this, "tcpPort", { port: cfg.port, bind: cfg.bind }).catch(() => {});
+        });
     }
 
     createConnection(socket, role) {

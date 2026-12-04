@@ -44,6 +44,7 @@ The adapter also stores received points below `ASDU-<address>` so values from di
 
 - Correct button-state metadata, sanitize configured state IDs and clamp all configurable timer values.
 - Require Admin >= 7.8.23 and update repository maintenance configuration.
+- (@GermanBluefox) In slave mode the server port is reported to js-controller 8, which warns when a port is used twice; in master mode js-controller 8 no longer lists the port of the remote station as used by the adapter.
 
 ### 0.1.26
 

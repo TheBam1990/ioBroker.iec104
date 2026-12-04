@@ -142,6 +142,7 @@
     "readme": "https://github.com/TheBam1990/ioBroker.iec104/blob/main/README.md",
     "loglevel": "info",
     "mode": "daemon",
+    "declareUsedResources": true,
     "type": "protocols",
     "tier": 3,
     "compact": true,
