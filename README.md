@@ -95,6 +95,6 @@ Older entries are available in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 ## License
 
-Copyright (c) 2026 TheBam1990
+Copyright (c) 2026-2027 TheBam1990
 
 MIT License. See [LICENSE](LICENSE) for details.
